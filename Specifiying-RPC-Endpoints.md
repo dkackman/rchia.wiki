@@ -2,6 +2,9 @@
 
 Because `rchia` uses RPC, it needs to additional information in order to connect to a given node. There are three approaches to defining endpoints.
 
+Using the `-v, --verbose` option will display the uri of the endpoint for all commands.
+
+
 ## Using the chia config
 
 `rchia` can look up endpoints in the normal chia config file; typically located at `~/.chia/mainnet/config/config.yaml`. In all cases `rchia` will need access to the private crt and key files that authenticate the RPC endpoints. `rchia` never copies or transmits these files, except to authenticate with the endpoint.
@@ -24,4 +27,28 @@ The details of the endpoint can be set on the command line with each call. With 
 
 ```bash
 ./rchia show -s --endpoint-uri https://node1:8555 --cert-path ~/certs/node1/private_full_node.crt --key-path ~/certs/node1/private_full_node.key
+```
+
+### Using saved endpoints
+
+`rchia` can [save endpoint details locally](https://github.com/dkackman/rchia/wiki/Managing-Saved-Enpoints) so that they can easily be reused. 
+
+#### Using the id of a saved endpoint
+
+Every saved endpoint has a unique id.
+
+```bash
+./rchia show -s --endpoint node1
+```
+
+### Using the default endpoint
+
+A default endpoint can be set. In any case where no endpoint details are set, or when the -de, --default-endpoint` option is specified, the default endpoint will be used.
+
+```bash
+./rchia show -s -v
+No endpoint opions set. Using default endpoint.
+Using endpoint https://localhost:8555/
+
+...
 ```
