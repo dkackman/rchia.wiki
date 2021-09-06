@@ -1,0 +1,27 @@
+# Endpoints
+
+Because `rchia` uses RPC, it needs to additional information in order to connect to a given node. There are three approaches to defining endpoints.
+
+## Using the chia config
+
+`rchia` can look up endpoints in the normal chia config file; typically located at `~/.chia/mainnet/config/config.yaml`. In all cases `rchia` will need access to the private crt and key files that authenticate the RPC endpoints. `rchia` never copies or transmits these files, except to authenticate with the endpoint.
+
+```bash
+./rchia show -s --default-config
+```
+
+The path to a chia config file can also be specified
+
+```bash
+./rchia show -s --config-path /some/path/config.yaml
+```
+
+When using the chia config file, each command will lookup the endpoint configuration required in order to find the endpoint address and path to the authentication certificate.
+
+## On the command line
+
+The details of the endpoint can be set on the command line with each call. With this approach the endpoint uri, as well as the path to the crt and key files must always be se set together.
+
+```bash
+./rchia show -s --endpoint-uri https://node1:8555 --cert-path ~/certs/node1/private_full_node.crt --key-path ~/certs/node1/private_full_node.key
+```
