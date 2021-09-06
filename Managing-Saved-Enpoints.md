@@ -1,5 +1,8 @@
 # Saved Endpoints
 
+Endpoints are saved in a setting file `~/.rchia/endpoints.json`.
+
+
 ```bash
 endpoints
   Manage saved endpoints.
