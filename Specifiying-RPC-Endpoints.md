@@ -1,6 +1,8 @@
 # Endpoints
 
-Because `rchia` uses RPC, it needs to additional information in order to connect to a given node. There are three approaches to defining endpoints and all `rchia` commands accept these endpoint options.
+Because `rchia` uses RPC, it needs to additional information in order to connect to a given node. In all cases `rchia` needs the private crt and key files that authenticate the RPC endpoints. `rchia` never copies or transmits these files, except to authenticate with the endpoint.
+
+There are three approaches to defining endpoints and all `rchia` commands accept these endpoint options.
 
 ```bash
 Options:
@@ -18,7 +20,7 @@ Using the `-v, --verbose` option will display the uri of the endpoint for all co
 
 ## Using the chia config
 
-`rchia` can look up endpoints in the normal chia config file; typically located at `~/.chia/mainnet/config/config.yaml`. In all cases `rchia` will need access to the private crt and key files that authenticate the RPC endpoints. `rchia` never copies or transmits these files, except to authenticate with the endpoint.
+`rchia` can look up endpoints in the normal chia config file; typically located at `~/.chia/mainnet/config/config.yaml`. 
 
 ```bash
 ./rchia show -s --default-config
