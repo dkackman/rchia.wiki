@@ -1,16 +1,17 @@
 # rchia
 
-`rchia` is a command line utility that allows you to manage [chia nodes](https://www.chia.net/) via RPC. This allows any number of nodes to be managed form the same machine.
+`rchia` is a command line utility that enables management of [chia nodes](https://www.chia.net/) via RPC. This allows any number of nodes to be managed centrally.
 
 It has most of the same commands and options as the regular chia CLI with a few additions and exceptions.
 
 ## Additions
 
-- `rchia status --services` - shows which services are running on a node
+- `rchia status services` - shows which services are running on a node
+- `rchia status ping` - pings the daemon 
 - `rchia plots list` - list the plots on a node 
 - `rchia plots log` - shows the log output for any running plot jobs or a specific plot job
 - `rchia plots queue` - shows the plot queue
-- `rchia endpoints` - commands for [managing endpoint definitions](https://github.com/dkackman/rchia/wiki/Managing-Saved-Enpoints)
+- `rchia endpoints` - commands for [managing endpoints](https://github.com/dkackman/rchia/wiki/Managing-Saved-Enpoints)
 
 ## Exceptions
 
