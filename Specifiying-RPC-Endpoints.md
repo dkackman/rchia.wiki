@@ -23,13 +23,13 @@ Using the `-v, --verbose` option will display the uri of the endpoint for all co
 `rchia` can look up endpoints in the normal chia config file; typically located at `~/.chia/mainnet/config/config.yaml`. 
 
 ```bash
-./rchia show -s --default-config
+./rchia show -s --default-chia-config
 ```
 
 The path to a chia config file can also be specified
 
 ```bash
-./rchia show -s --config-path /some/path/config.yaml
+./rchia show -s --chia-config-path /some/path/config.yaml
 ```
 
 When using the chia config file, each command will lookup the endpoint configuration required in order to find the endpoint address and path to the authentication certificate.
@@ -60,7 +60,7 @@ A default endpoint can be set. In any case where no endpoint details are set, or
 
 ```bash
 ./rchia show -s -v
-No endpoint opions set. Using default endpoint.
+No endpoint options set. Using default endpoint.
 Using endpoint https://localhost:8555/
 
 ...
