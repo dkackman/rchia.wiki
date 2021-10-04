@@ -23,13 +23,13 @@ Using the `-v, --verbose` option will display the uri of the endpoint for all co
 `rchia` can look up endpoints in the normal chia config file; typically located at `~/.chia/mainnet/config/config.yaml`. 
 
 ```bash
-./rchia show -s --default-chia-config
+./rchia show state --default-chia-config
 ```
 
 The path to a chia config file can also be specified
 
 ```bash
-./rchia show -s --chia-config-path /some/path/config.yaml
+./rchia show state --chia-config-path /some/path/config.yaml
 ```
 
 When using the chia config file, each command will lookup the endpoint configuration required in order to find the endpoint address and path to the authentication certificate.
@@ -39,7 +39,7 @@ When using the chia config file, each command will lookup the endpoint configura
 The details of the endpoint can be set on the command line with each call. With this approach the endpoint uri, as well as the path to the crt and key files must always be se set together.
 
 ```bash
-./rchia show -s --endpoint-uri https://node1:8555 --cert-path ~/certs/node1/private_full_node.crt --key-path ~/certs/node1/private_full_node.key
+./rchia show state --endpoint-uri https://node1:8555 --cert-path ~/certs/node1/private_full_node.crt --key-path ~/certs/node1/private_full_node.key
 ```
 
 ### Using saved endpoints
@@ -51,7 +51,7 @@ The details of the endpoint can be set on the command line with each call. With 
 Every saved endpoint has a unique id.
 
 ```bash
-./rchia show -s --endpoint node1
+./rchia show state --endpoint node1
 ```
 
 ### Using the default endpoint
@@ -59,7 +59,7 @@ Every saved endpoint has a unique id.
 A default endpoint can be set. In any case where no endpoint details are set, or when the -de, --default-endpoint` option is specified, the default endpoint will be used.
 
 ```bash
-./rchia show -s -v
+./rchia show state -v
 No endpoint options set. Using default endpoint.
 Using endpoint https://localhost:8555/
 
