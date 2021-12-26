@@ -8,6 +8,7 @@ It has most of the same commands and options as the regular chia CLI with a few 
 
 - `rchia services list` - shows which services are running on a node
 - `rchia node ping` - pings the daemon 
+- `rchia bech32` - commands for translating between hashes and addresses
 - `rchia plots list` - list the plots on a node 
 - `rchia plots log` - shows the log output for any running plot jobs or a specific plot job
 - `rchia plots queue` - shows the plot queue
