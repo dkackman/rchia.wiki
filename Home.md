@@ -6,8 +6,8 @@ It has most of the same commands and options as the regular chia CLI with a few 
 
 ## Additions
 
-- `rchia status services` - shows which services are running on a node
-- `rchia status ping` - pings the daemon 
+- `rchia services list` - shows which services are running on a node
+- `rchia node ping` - pings the daemon 
 - `rchia plots list` - list the plots on a node 
 - `rchia plots log` - shows the log output for any running plot jobs or a specific plot job
 - `rchia plots queue` - shows the plot queue
@@ -15,7 +15,7 @@ It has most of the same commands and options as the regular chia CLI with a few 
 
 ## Exceptions
 
-These commands aren't exposed via RPC 
+These commands aren't exposed via RPC, so are not supported
 
 - `chia init`
 - `chia configure`
